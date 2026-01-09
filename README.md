@@ -62,19 +62,8 @@ Z-scores:
 
 99% → 2.33
 
-𝑉
-𝑎
-𝑅
-=
-𝑉
-(
-−
-𝜇
-+
-𝑧
-𝜎
-)
 VaR=V(−μ+zσ)
+
 2️⃣ Historical Simulation VaR
 
 No distributional assumptions
